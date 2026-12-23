@@ -1,3 +1,4 @@
+@'
 # 🛡️ AI-Powered Deepfake Detection & Authentication System
 
 <div align="center">
@@ -11,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🚀-Startup%20Ready-ff69b4" alt="Startup Ready">
   <img src="https://img.shields.io/badge/🏆-Hackathon%20Winning-gold" alt="Hackathon Winning">
-  <img src="https://img.shields.io/badge/📊-Top%205%25%20Project-brightgreen" alt="Top 5% Project">
+  <img src="https://shields.io" alt="Top 5% Project">
 </p>
 
 ## 📋 Overview
@@ -34,6 +35,7 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 ## ✨ Features
 
 ### 🔬 Advanced AI Detection
+
 | Modality | Technology                | Accuracy  |
 |----------|------------------------ - |--------   |
 | 🎥 Video | ImageBind (1.2B params)  | 94.5%     |
@@ -64,6 +66,7 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 ## 🛠️ Technology Stack
 
 ### Backend
+
 | Technology | Version | Purpose                   |
 |------------|---------|-------------------------- |
 | Python     | 3.12+   | Core language             |
@@ -74,6 +77,7 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 | FPDF       | 1.7.2   | PDF report generation     |
 
 ### Frontend
+
 | Technology   | Version | Purpose      |
 |------------  |---------|---------     |
 | React        | 18.3.1  | UI framework |
@@ -97,12 +101,47 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 | **Text Processing**       | <1 second   |
 
 ### Dataset Performance
+
 | Datase                | Accuracy |
 |-----------------------|----------|
 | FaceForensics++ (C23) | 94.5%    |
 | Celeb-DF v2           | 92.3%    |
 | DFDC                  | 91.8%    |
 | Custom Test Set       | 95.1%    |
+
+## 📂 Datasets & Pre-trained Model Weights
+
+Due to GitHub's 100 MB file size limit, pre-trained deep learning weights are hosted on **Google Drive**, while the training datasets can be downloaded directly from **Kaggle**.
+
+### 1. Download Links
+
+| Resource | Description | Source | Download |
+| :--- | :--- | :--- | :--- |
+| **ImageBind Backbone** | Meta AI multimodal weights (`imagebind_huge.pth`, ~4.7 GB) | Google Drive | [Download ImageBind](https://google.com) |
+| **Fine-Tuned Models** | Trained Image, Video & Text classifiers (`trained_models/`) | Google Drive | [Download Trained Models](https://google.com) |
+| **Real vs Fake Faces** | 140k Real & StyleGAN-generated face images | Kaggle | [140k Real and Fake Faces](https://kaggle.com) |
+| **AI vs Human Text** | Labeled essays for AI text detection (`AI_Human.csv`) | Kaggle | [AI Vs Human Text](https://kaggle.com) |
+
+### 2. Directory Placement Guide
+
+After downloading, place the files into the exact folders shown below before starting the backend server:
+
+text
+AI_Deepfake_Detection/
+├── datasets/                          # Optional (only required for retraining)
+│   ├── real_vs_fake/
+│   └── AI_Human.csv
+│
+└── backend/
+    ├── models/
+    │   └── imagebind/
+    │       └── imagebind_huge.pth     # Place imagebind_huge.pth here
+    └── trained_models/                # Place downloaded trained_models folder here
+        ├── best_model.pth
+        ├── deepfake_image_model.pth
+        ├── deepfake_video_model.pth
+        └── text_model/
+
 
 ## 📦 Installation
 
@@ -115,10 +154,10 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 
 ### Quick Start
 
-```bash
+bash
 # Clone repository
-git clone https://github.com/yourusername/deepfake-detection.git
-cd deepfake-detection
+git clone https://github.com
+cd AI-Deepfake-Detection
 
 # Backend setup
 cd backend
@@ -140,4 +179,10 @@ npm run dev
 
 #start frontend
 (venv) PS D:\AI_Deepfake_Detection> cd frontend                                                                                                                        
-(venv) PS D:\AI_Deepfake_Detection\frontend> npm run dev  
+(venv) PS D:\AI_Deepfake_Detection\frontend> npm run dev
+
+'@ | Out-File -Encoding utf8 README.md
+
+git add README.md
+git commit -m "Add Google Drive model weights and Kaggle dataset links to README"
+git push
