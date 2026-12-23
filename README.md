@@ -1,4 +1,3 @@
-@'
 # 🛡️ AI-Powered Deepfake Detection & Authentication System
 
 <div align="center">
@@ -36,12 +35,12 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 
 ### 🔬 Advanced AI Detection
 
-| Modality | Technology                | Accuracy  |
-|----------|------------------------ - |--------   |
-| 🎥 Video | ImageBind (1.2B params)  | 94.5%     |
-| 🖼️ Image | Vision Transformer + CNN | 95.2%     |
-| 🎵 Audio | MFCC + LSTM              | 92.8%     |
-| 📝 Text  | Transformer-based        | 96.1%     |
+| Modality | Technology | Accuracy |
+| :--- | :--- | :--- |
+| 🎥 Video | ImageBind (1.2B params) | 94.5% |
+| 🖼️ Image | Vision Transformer + CNN | 95.2% |
+| 🎵 Audio | MFCC + LSTM | 92.8% |
+| 📝 Text | Transformer-based | 96.1% |
 
 ### 🔗 Blockchain Authentication
 - **SHA-256** cryptographic hashing
@@ -67,47 +66,47 @@ An advanced AI-powered security system that leverages **multimodal deep learning
 
 ### Backend
 
-| Technology | Version | Purpose                   |
-|------------|---------|-------------------------- |
-| Python     | 3.12+   | Core language             |
-| FastAPI    | 0.115.8 | REST API framework        |
-| PyTorch    | 2.5.1   | Deep learning             |
-| ImageBind  | 1.0     | Meta AI multimodal model  |
-| MongoDB    | 7.0     | Detection history storage |
-| FPDF       | 1.7.2   | PDF report generation     |
+| Technology | Version | Purpose |
+| :--- | :--- | :--- |
+| Python | 3.12+ | Core language |
+| FastAPI | 0.115.8 | REST API framework |
+| PyTorch | 2.5.1 | Deep learning |
+| ImageBind | 1.0 | Meta AI multimodal model |
+| MongoDB | 7.0 | Detection history storage |
+| FPDF | 1.7.2 | PDF report generation |
 
 ### Frontend
 
-| Technology   | Version | Purpose      |
-|------------  |---------|---------     |
-| React        | 18.3.1  | UI framework |
-| TypeScript   | 5.8.3   | Type safety  |
-| Vite         | 5.4.21  | Build tool   |
-| Tailwind CSS | 3.4.17  | Styling      |
-| Lucide React | 0.462.0 | Icons        |
-| Axios        | 1.8.4   | API calls    |
+| Technology | Version | Purpose |
+| :--- | :--- | :--- |
+| React | 18.3.1 | UI framework |
+| TypeScript | 5.8.3 | Type safety |
+| Vite | 5.4.21 | Build tool |
+| Tailwind CSS | 3.4.17 | Styling |
+| Lucide React | 0.462.0 | Icons |
+| Axios | 1.8.4 | API calls |
 
 ---
 ## 📊 Performance Metrics
 
-| Metric                    | Value       |
-|------------------------  -|-------------|
-| **Model Size**            | 4.7 GB      |
-| **Model Parameters**      | 1.2 Billion |
+| Metric | Value |
+| :--- | :--- |
+| **Model Size** | 4.7 GB |
+| **Model Parameters** | 1.2 Billion |
 | **Average Response Time** | 3.2 seconds |
-| **Video Processing**      | 2-4 seconds |
-| **Image Processing**      | 1-2 seconds |
-| **Audio Processing**      | 1-3 seconds |
-| **Text Processing**       | <1 second   |
+| **Video Processing** | 2-4 seconds |
+| **Image Processing** | 1-2 seconds |
+| **Audio Processing** | 1-3 seconds |
+| **Text Processing** | <1 second |
 
 ### Dataset Performance
 
-| Datase                | Accuracy |
-|-----------------------|----------|
-| FaceForensics++ (C23) | 94.5%    |
-| Celeb-DF v2           | 92.3%    |
-| DFDC                  | 91.8%    |
-| Custom Test Set       | 95.1%    |
+| Datase | Accuracy |
+| :--- | :--- |
+| FaceForensics++ (C23) | 94.5% |
+| Celeb-DF v2 | 92.3% |
+| DFDC | 91.8% |
+| Custom Test Set | 95.1% |
 
 ## 📂 Datasets & Pre-trained Model Weights
 
@@ -117,8 +116,8 @@ Due to GitHub's 100 MB file size limit, pre-trained deep learning weights are ho
 
 | Resource | Description | Source | Download |
 | :--- | :--- | :--- | :--- |
-| **ImageBind Backbone** | Meta AI multimodal weights (`imagebind_huge.pth`, ~4.7 GB) | Google Drive | [Download ImageBind](https://google.com) |
-| **Fine-Tuned Models** | Trained Image, Video & Text classifiers (`trained_models/`) | Google Drive | [Download Trained Models](https://google.com) |
+| **ImageBind Backbone** | Meta AI multimodal weights (`imagebind_huge.pth`, ~4.7 GB) | Google Drive | [Download ImageBind]       (https://drive.google.com/file/d/1qMBIpSgVzfQc0ia_aAjgN1eFWSlh9G9j/view?usp=sharing) |
+| **Fine-Tuned Models** | Trained Image, Video & Text classifiers (`trained_models/`) | Google Drive | [Download Trained Models](https://drive.google.com/drive/folders/12yAWYcmFlyrFP8AC9oxP7Y9QiYU1SokM?usp=sharing) |
 | **Real vs Fake Faces** | 140k Real & StyleGAN-generated face images | Kaggle | [140k Real and Fake Faces](https://kaggle.com) |
 | **AI vs Human Text** | Labeled essays for AI text detection (`AI_Human.csv`) | Kaggle | [AI Vs Human Text](https://kaggle.com) |
 
@@ -126,7 +125,6 @@ Due to GitHub's 100 MB file size limit, pre-trained deep learning weights are ho
 
 After downloading, place the files into the exact folders shown below before starting the backend server:
 
-text
 AI_Deepfake_Detection/
 ├── datasets/                          # Optional (only required for retraining)
 │   ├── real_vs_fake/
@@ -141,7 +139,6 @@ AI_Deepfake_Detection/
         ├── deepfake_image_model.pth
         ├── deepfake_video_model.pth
         └── text_model/
-
 
 ## 📦 Installation
 
@@ -169,7 +166,7 @@ pip install -r requirements.txt
 # Place imagebind_huge.pth in backend/models/imagebind/
 
 # Start backend
-(venv) PS D:\AI_Deepfake_Detection> cd backend                                                                                                    
+(venv) PS D:\AI_Deepfake_Detection> cd backend
 (venv) PS D:\AI_Deepfake_Detection\backend> uvicorn main:app --reload   
 
 # Frontend setup (new terminal)
@@ -178,11 +175,5 @@ npm install
 npm run dev
 
 #start frontend
-(venv) PS D:\AI_Deepfake_Detection> cd frontend                                                                                                                        
+(venv) PS D:\AI_Deepfake_Detection> cd frontend
 (venv) PS D:\AI_Deepfake_Detection\frontend> npm run dev
-
-'@ | Out-File -Encoding utf8 README.md
-
-git add README.md
-git commit -m "Add Google Drive model weights and Kaggle dataset links to README"
-git push
