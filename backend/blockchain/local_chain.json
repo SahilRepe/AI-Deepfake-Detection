@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43",
+      "metadata": {
+        "task_id": "b9bdaa1f-5a37-4848-a964-8ffcea572d1b",
+        "filename": "WhatsApp Video .mp4",
+        "prediction": "REAL",
+        "confidence": 51.45
+      },
+      "timestamp": "2026-02-16T18:53:11.408214",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "hash": "ae4341eba390ad1810d16e90680a200a99c4378f65c03681ebbbc96610a3e042",
+      "metadata": {
+        "task_id": "d56af70e-12ec-4b0c-902e-4d90788f6d77",
+        "filename": "video for free.mp4",
+        "prediction": "REAL",
+        "confidence": 51.71
+      },
+      "timestamp": "2026-02-16T18:55:18.036460",
+      "previous_hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43"
+    },
+    {
+      "hash": "ae4341eba390ad1810d16e90680a200a99c4378f65c03681ebbbc96610a3e042",
+      "metadata": {
+        "task_id": "b840dd10-5db0-461f-b4c7-3bed7cbe015d",
+        "filename": "video for free.mp4",
+        "prediction": "FAKE",
+        "confidence": 51.02
+      },
+      "timestamp": "2026-02-16T19:24:39.592083",
+      "previous_hash": "ae4341eba390ad1810d16e90680a200a99c4378f65c03681ebbbc96610a3e042"
+    },
+    {
+      "hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43",
+      "metadata": {
+        "task_id": "e824c350-1ede-40a1-ab7c-0b1b17481fac",
+        "filename": "WhatsApp Video .mp4",
+        "prediction": "FAKE",
+        "confidence": 51.25
+      },
+      "timestamp": "2026-02-16T19:27:16.661249",
+      "previous_hash": "ae4341eba390ad1810d16e90680a200a99c4378f65c03681ebbbc96610a3e042"
+    },
+    {
+      "hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43",
+      "metadata": {
+        "task_id": "fb2e978f-e41d-464f-8d30-0e640538094b",
+        "filename": "WhatsApp Video .mp4",
+        "prediction": "REAL",
+        "confidence": 50.79
+      },
+      "timestamp": "2026-02-17T22:09:17.892966",
+      "previous_hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43"
+    },
+    {
+      "hash": "ae4341eba390ad1810d16e90680a200a99c4378f65c03681ebbbc96610a3e042",
+      "metadata": {
+        "task_id": "b01649b6-d9f1-4143-a34e-7bbebba17e60",
+        "filename": "video for free.mp4",
+        "prediction": "REAL",
+        "confidence": 51.07
+      },
+      "timestamp": "2026-02-17T22:15:18.043801",
+      "previous_hash": "7c9b555dc3b7fdd60dff1469c32d05756450ebb46905c939ad0b79083abd6d43"
+    }
+  ]
+}
