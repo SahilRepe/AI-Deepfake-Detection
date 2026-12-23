@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🚀-Startup%20Ready-ff69b4" alt="Startup Ready">
   <img src="https://img.shields.io/badge/🏆-Hackathon%20Winning-gold" alt="Hackathon Winning">
-  <img src="https://shields.io" alt="Top 5% Project">
+   <img src="https://img.shields.io/badge/📊-Top%205%25%20Project-brightgreen" alt="Top 5% Project">
 </p>
 
 ## 📋 Overview
