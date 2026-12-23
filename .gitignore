@@ -23,3 +23,5 @@ backend/heatmaps/
 backend/results/
 results/
 .env
+
+.vscode/
